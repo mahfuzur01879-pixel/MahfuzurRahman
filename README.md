@@ -43,7 +43,7 @@ Online jersey shopping website using PHP & MySQL.
 
 🛒 Cricket Academy Management  System  using c
 
-🛒 Car Rental System final OOP Project
+🛒 Car Rental System final OOP Project using java
 
 ## 📫 Connect with Me
 
